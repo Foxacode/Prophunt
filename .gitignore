@@ -1,7 +1,6 @@
-node_modules/
-.runtime/
-dist/
-.env
-.env.*
-logs/
+node_modules
+.runtime
+.npmrc
+package-lock.json
+.DS_Store
 *.log
